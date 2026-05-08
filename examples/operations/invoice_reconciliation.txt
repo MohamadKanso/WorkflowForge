@@ -1,0 +1,6 @@
+Finance downloads invoices from a vendor portal every Friday.
+The team manually matches invoice numbers against a spreadsheet and an email thread.
+If a value does not match, someone asks Operations to check delivery notes.
+Approvals are delayed because the owner changes depending on the supplier.
+Managers want a simple report showing what was paid, what is blocked and why.
+

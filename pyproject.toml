@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workflowforge"
+version = "0.1.0"
+description = "Open-source workflow intelligence for turning messy operational context into structured execution systems."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohamad Kanso" }]
+keywords = [
+  "workflow",
+  "operations",
+  "automation",
+  "ai",
+  "process-mining",
+  "open-source",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+workflowforge = "workflowforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["workflowforge*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+

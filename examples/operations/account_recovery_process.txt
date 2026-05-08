@@ -1,0 +1,7 @@
+Support receives urgent account recovery messages from email and Slack.
+The agent copies details into a spreadsheet and asks a manager for approval.
+The manager checks whether the client has open tickets, then sends the case to security.
+Security reviews suspicious login history, but the evidence is split across two dashboards.
+The customer waits while the handoff moves between support, security and operations.
+The same process repeats every week and nobody has a clear view of where the delay happens.
+
