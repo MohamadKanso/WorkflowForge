@@ -11,4 +11,4 @@ build/
 .venv/
 node_modules/
 playwright-report/
-
+tmp/

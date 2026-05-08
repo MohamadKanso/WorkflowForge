@@ -10,139 +10,233 @@
     <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
   </head>
   <body>
-    <header class="topbar">
-      <nav class="nav shell" aria-label="Main navigation">
-        <a class="brand" href="index.html">
-          <span class="mark">WF</span>
-          <span>WorkflowForge</span>
-        </a>
-        <div class="links">
-          <a class="active" href="index.html">Demo</a>
-          <a href="progression.html">Progression</a>
-          <a href="why.html">Why this was built</a>
-          <a href="https://github.com/MohamadKanso/WorkflowForge">GitHub</a>
+    <div class="app-shell">
+      <aside class="side-rail" aria-label="Project navigation">
+        <div class="rail-logo">
+          <div class="dot-logo">WORK<br>FLOW<br><span>FORGE</span></div>
+          <div class="rail-version">open source · v0.1.0</div>
         </div>
-      </nav>
-    </header>
 
-    <main class="shell">
-      <section class="hero">
-        <div>
-          <h1>Turn operational chaos into execution systems.</h1>
-          <p>
-            WorkflowForge analyses messy process notes, finds workflow friction and turns the result
-            into ranked automation ideas, diagrams and a practical handover pack.
-          </p>
-        </div>
-        <aside class="hero-meta" aria-label="Project summary">
-          <span class="mono">Open-source workflow intelligence</span>
-          <div class="meta-grid">
-            <div class="metric"><strong>Local</strong><span>Runs in the browser demo without an account.</span></div>
-            <div class="metric"><strong>Clear</strong><span>Explains every finding in plain language.</span></div>
-            <div class="metric"><strong>Useful</strong><span>Built for teams, operators and builders.</span></div>
-            <div class="metric"><strong>Ready</strong><span>Includes tests, docs and GitHub issues.</span></div>
-          </div>
-        </aside>
-      </section>
+        <nav class="rail-nav" aria-label="Main navigation">
+          <a class="active" href="index.html">
+            <span class="nav-icon">01</span>
+            <span><strong>Demo</strong><span>analyse context</span></span>
+          </a>
+          <a href="progression.html">
+            <span class="nav-icon">02</span>
+            <span><strong>Progression</strong><span>build phases</span></span>
+          </a>
+          <a href="why.html">
+            <span class="nav-icon">03</span>
+            <span><strong>Why built</strong><span>purpose map</span></span>
+          </a>
+          <a href="https://github.com/MohamadKanso/WorkflowForge">
+            <span class="nav-icon">GH</span>
+            <span><strong>GitHub</strong><span>source code</span></span>
+          </a>
+        </nav>
 
-      <section class="workspace" aria-label="WorkflowForge demo">
-        <div class="panel">
-          <div class="panel-header">
-            <h2><span class="index">01</span>Messy context</h2>
-            <span class="mono">Input</span>
-          </div>
-          <div class="panel-body">
-            <div class="sample-row" aria-label="Sample contexts">
-              <button class="primary" data-sample="support">Support handoff</button>
-              <button class="ghost" data-sample="invoice">Invoice process</button>
-              <button class="ghost" data-sample="research">Research workflow</button>
+        <div class="rail-footer">
+          <div class="system-card">
+            <span class="micro">live signal</span>
+            <div class="signal-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
             </div>
-            <textarea id="contextInput" class="context-input" aria-label="Operational context"></textarea>
-            <div class="input-actions">
-              <label class="file-label" for="fileInput">Upload .txt file</label>
-              <input id="fileInput" class="file-input" type="file" accept=".txt,text/plain">
+            <p class="muted">Local-first demo. No account. No API key.</p>
+          </div>
+          <div class="profile-card">
+            <div class="profile-row">
+              <span class="avatar-box">MK</span>
               <div>
-                <button id="clearButton" class="ghost" type="button">Clear</button>
-                <button id="analyseButton" class="primary" type="button">Analyse</button>
+                <strong>Mohamad Kanso</strong>
+                <div class="rail-version">maintainer</div>
               </div>
             </div>
           </div>
         </div>
+      </aside>
 
-        <div class="panel">
+      <main class="main-board">
+        <header class="top-strip">
+          <div class="top-left">
+            <span class="wf-mark">WF</span>
+            <div>
+              <div class="top-title">WorkflowForge</div>
+              <div class="top-subtitle">operational intelligence · demo</div>
+            </div>
+          </div>
+          <nav class="top-links" aria-label="Page links">
+            <a class="active" href="index.html">Demo</a>
+            <a href="progression.html">Progression</a>
+            <a href="why.html">Why this was built</a>
+            <a href="https://github.com/MohamadKanso/WorkflowForge">GitHub</a>
+          </nav>
+        </header>
+
+        <section class="page-title">
+          <div>
+            <span class="section-kicker">01 - Demo · context to execution</span>
+            <h1>Make messy operations readable.</h1>
+          </div>
+          <div class="status-grid" aria-label="Project status">
+            <div><strong>4</strong><span>outputs: map, bottlenecks, ranking, handover</span></div>
+            <div><strong>0</strong><span>accounts or API keys needed for the demo</span></div>
+            <div><strong>MIT</strong><span>open source and contributor-friendly</span></div>
+            <div><strong>UK</strong><span>plain English documentation</span></div>
+          </div>
+        </section>
+
+        <section class="demo-layout" aria-label="WorkflowForge demo">
+          <div class="panel">
+            <div class="panel-header">
+              <h2><span class="index">1.</span>Ingest operational context</h2>
+              <span class="micro">input</span>
+            </div>
+            <div class="panel-body">
+              <div class="sample-row" aria-label="Sample contexts">
+                <button class="primary" data-sample="support">Support handoff</button>
+                <button class="ghost" data-sample="invoice">Invoice process</button>
+                <button class="ghost" data-sample="research">Research workflow</button>
+              </div>
+              <textarea id="contextInput" class="context-input" aria-label="Operational context"></textarea>
+              <div class="input-actions">
+                <label class="file-label" for="fileInput">Upload .txt</label>
+                <input id="fileInput" class="file-input" type="file" accept=".txt,text/plain">
+                <div class="sample-row">
+                  <button id="clearButton" class="ghost" type="button">Clear</button>
+                  <button id="analyseButton" class="primary" type="button">Analyse</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h2><span class="index">2.</span>Workflow orbit</h2>
+              <span class="micro">visual map</span>
+            </div>
+            <div class="panel-body">
+              <div class="orbit-stage" aria-label="Workflow orbit visual">
+                <div class="orbit-line" aria-hidden="true"></div>
+                <div class="orbit-node node-1"><strong>IN</strong></div>
+                <div class="orbit-node node-2 red"><strong>FR</strong></div>
+                <div class="orbit-node node-3"><strong>YOU</strong></div>
+                <div class="orbit-node node-4 red"><strong>AI</strong></div>
+                <div class="orbit-node node-5"><strong>PK</strong></div>
+                <div class="node-caption caption-1">Input<small>messy docs</small></div>
+                <div class="node-caption caption-2">Friction<small>bottlenecks</small></div>
+                <div class="node-caption caption-3">WorkflowForge<small>structure</small></div>
+                <div class="node-caption caption-4">Opportunity<small>ranked ideas</small></div>
+                <div class="node-caption caption-5">Pack<small>handover</small></div>
+                <div class="real-time">analysis running</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h2><span class="index">3.</span>Intelligence output</h2>
+              <span class="micro">results</span>
+            </div>
+            <div class="panel-body">
+              <div class="result-grid" aria-label="Result counters">
+                <div class="result-card"><small>Steps</small><strong id="workflowCount">0</strong></div>
+                <div class="result-card"><small>Blocks</small><strong id="bottleneckCount">0</strong></div>
+                <div class="result-card"><small>Ideas</small><strong id="opportunityCount">0</strong></div>
+                <div class="result-card"><small>Teams</small><strong id="ownerCount">0</strong></div>
+              </div>
+              <p id="summary" class="muted"></p>
+              <h3 class="card-label">AI opportunity ranking</h3>
+              <div id="opportunities" class="list opportunity-stack"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="explain-strip" aria-label="How the demo helps">
+          <article class="visual-card">
+            <div class="mini-chaos" aria-hidden="true"></div>
+            <h3>Messy input</h3>
+            <p>Docs, transcripts and notes arrive scattered and unclear.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-map" aria-hidden="true"></div>
+            <h3>Workflow map</h3>
+            <p>The system turns vague context into named process steps.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-bars" aria-hidden="true"></div>
+            <h3>Priority</h3>
+            <p>Ideas are ranked by value, effort, risk and feasibility.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-flow" aria-hidden="true"></div>
+            <h3>Prototype</h3>
+            <p>The output becomes a practical architecture outline.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-docs" aria-hidden="true"></div>
+            <h3>Handover</h3>
+            <p>Teams get notes for security, rollout and evaluation.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-memory" aria-hidden="true"></div>
+            <h3>Memory</h3>
+            <p>The roadmap tracks recurring operational pain points.</p>
+          </article>
+        </section>
+
+        <section class="panel diagram-panel">
           <div class="panel-header">
-            <h2><span class="index">02</span>Workflow intelligence</h2>
-            <span class="mono">Output</span>
+            <h2><span class="index">4.</span>Workflow visualiser</h2>
+            <span class="micro">Mermaid source</span>
           </div>
           <div class="panel-body">
-            <div class="result-grid" aria-label="Result counters">
-              <div class="result-card"><small>Steps</small><strong id="workflowCount">0</strong></div>
-              <div class="result-card"><small>Bottlenecks</small><strong id="bottleneckCount">0</strong></div>
-              <div class="result-card"><small>Opportunities</small><strong id="opportunityCount">0</strong></div>
-              <div class="result-card"><small>Teams</small><strong id="ownerCount">0</strong></div>
-            </div>
-            <p id="summary" class="muted"></p>
-            <div class="columns">
-              <section>
-                <h3 class="mono">Bottlenecks</h3>
-                <div id="bottlenecks" class="list"></div>
-              </section>
-              <section>
-                <h3 class="mono">AI opportunity ranking</h3>
-                <div id="opportunities" class="list"></div>
-              </section>
+            <div class="mermaid-wrap">
+              <pre id="workflowDiagram" class="mermaid"></pre>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section class="panel diagram-panel">
-        <div class="panel-header">
-          <h2><span class="index">03</span>Workflow visualiser</h2>
-          <span class="mono">Mermaid.js</span>
-        </div>
-        <div class="panel-body">
-          <div class="mermaid-wrap">
-            <pre id="workflowDiagram" class="mermaid"></pre>
+        <section class="panel prototype-panel">
+          <div class="panel-header">
+            <h2><span class="index">5.</span>Prototype builder and handover pack</h2>
+            <span class="micro">execution notes</span>
           </div>
-        </div>
-      </section>
-
-      <section class="panel prototype-panel">
-        <div class="panel-header">
-          <h2><span class="index">04</span>Prototype builder and handover pack</h2>
-          <span class="mono">Implementation-ready</span>
-        </div>
-        <div class="panel-body proto-grid">
-          <section class="story-section">
-            <h2>Prototype stack</h2>
-            <ul id="prototypeStack"></ul>
-          </section>
-          <section class="story-section">
-            <h2>Orchestration plan</h2>
-            <ul id="prototypeFlow"></ul>
-          </section>
-          <section class="story-section">
-            <h2>Production handover</h2>
-            <div id="handover" class="list"></div>
-          </section>
-          <section class="story-section">
-            <h2>API shape</h2>
-            <pre class="code-block">POST /analyse
+          <div class="panel-body proto-grid">
+            <section class="story-section">
+              <span class="section-kicker">stack</span>
+              <h2>Prototype stack</h2>
+              <ul id="prototypeStack"></ul>
+            </section>
+            <section class="story-section">
+              <span class="section-kicker">flow</span>
+              <h2>Orchestration plan</h2>
+              <ul id="prototypeFlow"></ul>
+            </section>
+            <section class="story-section">
+              <span class="section-kicker">handover</span>
+              <h2>Production notes</h2>
+              <div id="handover" class="list"></div>
+            </section>
+            <section class="story-section">
+              <span class="section-kicker">api</span>
+              <h2>API shape</h2>
+              <pre class="code-block">POST /analyse
   input: text or files
   output: workflow report
 
 POST /prototype
   input: chosen opportunity
   output: implementation spec</pre>
-          </section>
-        </div>
-      </section>
-    </main>
+            </section>
+          </div>
+        </section>
 
-    <footer class="footer">
-      <div class="shell">MIT licensed. Built in the open for people who want clearer operations before adding AI.</div>
-    </footer>
+        <footer class="footer">
+          MIT licensed · Built for people who want clearer operations before adding AI.
+        </footer>
+      </main>
+    </div>
 
     <script src="app.js"></script>
   </body>

@@ -214,9 +214,12 @@ function render(result) {
   setText("#ownerCount", result.owners.length);
   setText("#summary", `Found ${result.steps.length} workflow steps, ${result.bottlenecks.length} bottlenecks and ${result.opportunities.length} ranked opportunities.`);
 
-  document.querySelector("#bottlenecks").innerHTML = result.bottlenecks.length
-    ? result.bottlenecks.map((item) => `<article class="item"><strong>${item.label} / ${item.severity}</strong><p>${item.evidence}</p></article>`).join("")
-    : `<article class="item"><strong>No major bottleneck detected</strong><p>The workflow may need more context before it can be improved safely.</p></article>`;
+  const bottleneckList = document.querySelector("#bottlenecks");
+  if (bottleneckList) {
+    bottleneckList.innerHTML = result.bottlenecks.length
+      ? result.bottlenecks.map((item) => `<article class="item"><strong>${item.label} / ${item.severity}</strong><p>${item.evidence}</p></article>`).join("")
+      : `<article class="item"><strong>No major bottleneck detected</strong><p>The workflow may need more context before it can be improved safely.</p></article>`;
+  }
 
   document.querySelector("#opportunities").innerHTML = result.opportunities.map((item) => `
     <article class="item">
@@ -231,7 +234,7 @@ function render(result) {
   const diagram = document.querySelector("#workflowDiagram");
   diagram.textContent = result.mermaid;
   diagram.removeAttribute("data-processed");
-  if (window.mermaid) window.mermaid.run({ nodes: [diagram] });
+  if (window.mermaid && diagram) window.mermaid.run({ nodes: [diagram] });
 
   document.querySelector("#prototypeStack").innerHTML = result.prototype.stack.map((item) => `<li>${item}</li>`).join("");
   document.querySelector("#prototypeFlow").innerHTML = result.prototype.flow.map((item) => `<li>${item}</li>`).join("");
@@ -252,10 +255,10 @@ if (window.mermaid) {
     theme: "dark",
     themeVariables: {
       background: "#06100b",
-      primaryColor: "#0a1711",
-      primaryTextColor: "#eff7f2",
-      primaryBorderColor: "#16f58a",
-      lineColor: "#55e7ff",
+      primaryColor: "#111111",
+      primaryTextColor: "#f1eee7",
+      primaryBorderColor: "#ff2a2f",
+      lineColor: "#ff2a2f",
       fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace"
     }
   });
@@ -263,4 +266,3 @@ if (window.mermaid) {
 
 input.value = samples.support;
 analyse();
-

@@ -9,124 +9,149 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="topbar">
-      <nav class="nav shell" aria-label="Main navigation">
-        <a class="brand" href="index.html">
-          <span class="mark">WF</span>
-          <span>WorkflowForge</span>
-        </a>
-        <div class="links">
-          <a href="index.html">Demo</a>
-          <a href="progression.html">Progression</a>
-          <a class="active" href="why.html">Why this was built</a>
-          <a href="https://github.com/MohamadKanso/WorkflowForge">GitHub</a>
+    <div class="app-shell">
+      <aside class="side-rail" aria-label="Project navigation">
+        <div class="rail-logo">
+          <div class="dot-logo">WORK<br>FLOW<br><span>FORGE</span></div>
+          <div class="rail-version">open source · v0.1.0</div>
         </div>
-      </nav>
-    </header>
-
-    <main class="shell">
-      <section class="page-hero">
-        <h1>Why this was built</h1>
-        <p>
-          Many AI projects start with a model and then look for a problem. WorkflowForge starts with
-          the way organisations actually work.
-        </p>
-      </section>
-
-      <section class="content-grid">
-        <div class="story">
-          <section class="story-section">
-            <span class="mono">The problem</span>
-            <h2>Useful work is often hidden inside messy context</h2>
-            <p>
-              Teams do not usually have one clean workflow document. They have meeting notes, old
-              process docs, spreadsheets, Slack threads, emails, handoffs and decisions that live in
-              people's heads.
-            </p>
-            <p>
-              That makes it hard to see which work should be automated, which work simply needs a
-              clearer owner and which work is too risky to automate yet.
-            </p>
-          </section>
-
-          <section class="story-section">
-            <span class="mono">The idea</span>
-            <h2>Structure first, automation second</h2>
-            <p>
-              WorkflowForge turns raw operational notes into a clearer system. It looks for workflow
-              steps, bottlenecks, repeated tasks, ownership gaps and possible automation ideas.
-            </p>
-            <p>
-              The important part is that it does not jump straight to "build a chatbot". It asks a
-              better question first: what is the actual work, where does it slow down and what would
-              help the team move faster safely?
-            </p>
-          </section>
-
-          <section class="story-section">
-            <span class="mono">How it works</span>
-            <h2>Four simple stages</h2>
-            <ul>
-              <li>Paste or upload messy operational context.</li>
-              <li>The engine extracts workflow steps and signs of friction.</li>
-              <li>WorkflowForge ranks automation opportunities by impact, feasibility, complexity and risk.</li>
-              <li>It creates a diagram, prototype outline and production handover notes.</li>
-            </ul>
-          </section>
-
-          <section class="story-section">
-            <span class="mono">Why it matters</span>
-            <h2>It shows practical AI thinking</h2>
-            <p>
-              Real AI adoption is not only about prompts. It is about understanding teams, processes,
-              risk, handoffs, evaluation and what happens after a prototype works once.
-            </p>
-            <p>
-              WorkflowForge is designed as a small open-source example of that mindset.
-            </p>
-          </section>
+        <nav class="rail-nav" aria-label="Main navigation">
+          <a href="index.html"><span class="nav-icon">01</span><span><strong>Demo</strong><span>analyse context</span></span></a>
+          <a href="progression.html"><span class="nav-icon">02</span><span><strong>Progression</strong><span>build phases</span></span></a>
+          <a class="active" href="why.html"><span class="nav-icon">03</span><span><strong>Why built</strong><span>purpose map</span></span></a>
+          <a href="https://github.com/MohamadKanso/WorkflowForge"><span class="nav-icon">GH</span><span><strong>GitHub</strong><span>source code</span></span></a>
+        </nav>
+        <div class="rail-footer">
+          <div class="system-card">
+            <span class="micro">purpose signal</span>
+            <div class="signal-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <p class="muted">The point is not another chatbot. The point is understanding how work actually moves.</p>
+          </div>
         </div>
+      </aside>
 
-        <aside class="story">
-          <section class="story-section">
-            <span class="mono">Inputs</span>
-            <h2>What it can read</h2>
-            <ul>
-              <li>Meeting notes</li>
-              <li>SOPs and process docs</li>
-              <li>Operational transcripts</li>
-              <li>Plain-text exports from tools</li>
-              <li>Spreadsheet-like process notes</li>
-            </ul>
-          </section>
+      <main class="main-board">
+        <header class="top-strip">
+          <div class="top-left">
+            <span class="wf-mark">WF</span>
+            <div>
+              <div class="top-title">WorkflowForge</div>
+              <div class="top-subtitle">purpose and method</div>
+            </div>
+          </div>
+          <nav class="top-links" aria-label="Page links">
+            <a href="index.html">Demo</a>
+            <a href="progression.html">Progression</a>
+            <a class="active" href="why.html">Why this was built</a>
+            <a href="https://github.com/MohamadKanso/WorkflowForge">GitHub</a>
+          </nav>
+        </header>
 
-          <section class="story-section">
-            <span class="mono">Outputs</span>
-            <h2>What it produces</h2>
-            <ul>
-              <li>Workflow maps</li>
-              <li>Bottleneck analysis</li>
-              <li>AI opportunity rankings</li>
-              <li>Prototype architecture</li>
-              <li>Production handover notes</li>
-            </ul>
-          </section>
+        <section class="page-title">
+          <div>
+            <span class="section-kicker">03 - Why · structure before automation</span>
+            <h1>AI is only useful when the workflow is understood.</h1>
+          </div>
+          <p>
+            WorkflowForge was built to show a practical way of thinking about AI inside organisations.
+            It starts with the work, the handoffs and the friction before recommending automation.
+          </p>
+        </section>
 
-          <section class="story-section">
-            <span class="mono">Ethical stance</span>
-            <h2>Do not automate blindly</h2>
+        <section class="purpose-panel">
+          <div class="purpose-map" aria-label="WorkflowForge method">
+            <article class="purpose-step">
+              <span class="section-kicker">input</span>
+              <h2>Messy context</h2>
+              <p>Teams have notes, transcripts, spreadsheets and old process docs.</p>
+            </article>
+            <article class="purpose-step">
+              <span class="section-kicker">map</span>
+              <h2>Workflow shape</h2>
+              <p>The system identifies steps, owners and handoffs in plain language.</p>
+            </article>
+            <article class="purpose-step">
+              <span class="section-kicker">friction</span>
+              <h2>Bottlenecks</h2>
+              <p>It flags manual work, repeated tasks, delays and unclear ownership.</p>
+            </article>
+            <article class="purpose-step">
+              <span class="section-kicker">ranking</span>
+              <h2>AI opportunities</h2>
+              <p>Ideas are ranked by impact, feasibility, complexity and risk.</p>
+            </article>
+            <article class="purpose-step">
+              <span class="section-kicker">handover</span>
+              <h2>Build plan</h2>
+              <p>The output becomes architecture, evaluation and rollout notes.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-grid">
+          <div class="story-section">
+            <span class="section-kicker">the problem</span>
+            <h2>Companies do not usually have one clean process document.</h2>
             <p>
-              WorkflowForge is meant to support human judgement. It should help teams decide what to
-              improve, but it should not silently automate sensitive operational decisions without
-              review.
+              They have meeting notes, Slack threads, email chains, spreadsheets, old SOPs and
+              decisions that live in people's heads. That makes it hard to know what should be
+              automated, what needs a clearer owner and what is too risky to automate yet.
             </p>
-          </section>
-        </aside>
-      </section>
-    </main>
+            <p>
+              WorkflowForge gives that messy context a shape. It does not pretend that every problem
+              needs a chatbot. It shows the workflow first.
+            </p>
+          </div>
 
-    <footer class="footer">
-      <div class="shell">Open source, MIT licensed and written in plain UK English.</div>
-    </footer>
+          <aside class="story-section">
+            <span class="section-kicker">ethical stance</span>
+            <h2>Do not automate blindly.</h2>
+            <p>
+              The tool is decision support. It should help people understand a workflow and choose
+              sensible next steps. Sensitive processes still need human review.
+            </p>
+          </aside>
+        </section>
+
+        <section class="explain-strip" aria-label="Project value">
+          <article class="visual-card">
+            <div class="mini-chaos" aria-hidden="true"></div>
+            <h3>Systems thinking</h3>
+            <p>It shows awareness of how organisations really operate.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-map" aria-hidden="true"></div>
+            <h3>Product judgement</h3>
+            <p>It prioritises useful automation instead of chasing novelty.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-bars" aria-hidden="true"></div>
+            <h3>Business value</h3>
+            <p>It links workflow friction to time savings and risk.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-docs" aria-hidden="true"></div>
+            <h3>Open source</h3>
+            <p>It is readable, testable and easy for contributors to extend.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-flow" aria-hidden="true"></div>
+            <h3>Engineering realism</h3>
+            <p>It includes evaluation, observability and handover thinking.</p>
+          </article>
+          <article class="visual-card">
+            <div class="mini-memory" aria-hidden="true"></div>
+            <h3>Future layer</h3>
+            <p>The roadmap grows towards an operational memory graph.</p>
+          </article>
+        </section>
+
+        <footer class="footer">
+          Plain UK English · Dark mode · Built to explain the thinking as much as the software.
+        </footer>
+      </main>
+    </div>
   </body>
 </html>

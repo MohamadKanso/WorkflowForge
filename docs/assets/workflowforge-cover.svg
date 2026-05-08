@@ -1,26 +1,30 @@
 <svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">WorkflowForge</title>
-  <desc id="desc">A dark operational dashboard cover for WorkflowForge.</desc>
-  <rect width="1200" height="420" fill="#050807"/>
-  <path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M120 0V420M240 0V420M360 0V420M480 0V420M600 0V420M720 0V420M840 0V420M960 0V420M1080 0V420" stroke="#10251D" stroke-width="1"/>
-  <rect x="72" y="58" width="1056" height="304" fill="#07100C" stroke="#1D3B2F"/>
-  <rect x="104" y="92" width="238" height="210" fill="#08150F" stroke="#1E3A30"/>
-  <rect x="376" y="92" width="330" height="210" fill="#08150F" stroke="#1E3A30"/>
-  <rect x="740" y="92" width="354" height="210" fill="#08150F" stroke="#1E3A30"/>
-  <text x="104" y="349" fill="#9EB5A9" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">OPEN-SOURCE WORKFLOW INTELLIGENCE</text>
-  <text x="104" y="145" fill="#F0F6F2" font-family="Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="300">WorkflowForge</text>
-  <text x="104" y="188" fill="#9EB5A9" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="300">Turn messy operational context into structured workflows, automation opportunities and deployable AI systems.</text>
-  <rect x="104" y="230" width="132" height="42" fill="#17F58A"/>
-  <text x="126" y="257" fill="#020604" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">LIVE DEMO</text>
-  <text x="398" y="132" fill="#16F58A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">INPUT</text>
-  <text x="398" y="164" fill="#EAF2ED" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">Meeting notes</text>
-  <text x="398" y="196" fill="#EAF2ED" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">SOPs</text>
-  <text x="398" y="228" fill="#EAF2ED" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">Spreadsheets</text>
-  <text x="398" y="260" fill="#EAF2ED" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">Operational transcripts</text>
-  <text x="762" y="132" fill="#16F58A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">OUTPUT</text>
-  <text x="762" y="164" fill="#EAF2ED" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">Workflow maps</text>
-  <text x="762" y="196" fill="#EAF2ED" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">Bottleneck analysis</text>
-  <text x="762" y="228" fill="#EAF2ED" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">AI opportunity rankings</text>
-  <text x="762" y="260" fill="#EAF2ED" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">Production handover packs</text>
+  <desc id="desc">A dark red, white and black editorial interface cover for WorkflowForge.</desc>
+  <rect width="1200" height="420" fill="#070707"/>
+  <path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M0 350H1200M120 0V420M240 0V420M360 0V420M480 0V420M600 0V420M720 0V420M840 0V420M960 0V420M1080 0V420" stroke="#25211F" stroke-width="1"/>
+  <rect x="34" y="34" width="1132" height="352" stroke="#D8D0C5" stroke-width="2"/>
+  <rect x="34" y="34" width="214" height="352" fill="#0B0B0B" stroke="#D8D0C5" stroke-width="2"/>
+  <text x="62" y="84" fill="#F1EEE7" font-family="Courier New, monospace" font-size="30" font-weight="900">WORK</text>
+  <text x="62" y="116" fill="#F1EEE7" font-family="Courier New, monospace" font-size="30" font-weight="900">FLOW</text>
+  <text x="62" y="148" fill="#FF2A2F" font-family="Courier New, monospace" font-size="30" font-weight="900">FORGE</text>
+  <text x="62" y="178" fill="#8B8580" font-family="Courier New, monospace" font-size="12" letter-spacing="3">OPEN SOURCE</text>
+  <rect x="62" y="230" width="154" height="42" fill="#FF2A2F"/>
+  <text x="82" y="257" fill="white" font-family="Courier New, monospace" font-size="15" font-weight="900">LIVE DEMO</text>
+  <text x="278" y="62" fill="#FF2A2F" font-family="Courier New, monospace" font-size="14" font-weight="900" letter-spacing="5">01 - CONTEXT TO EXECUTION</text>
+  <text x="278" y="145" fill="#F1EEE7" font-family="Inter, Helvetica, Arial, sans-serif" font-size="66" font-weight="900" letter-spacing="-3">Make messy</text>
+  <text x="278" y="212" fill="#F1EEE7" font-family="Inter, Helvetica, Arial, sans-serif" font-size="66" font-weight="900" letter-spacing="-3">operations readable.</text>
+  <text x="280" y="258" fill="#C9C1B6" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20">Workflow maps, bottleneck analysis, AI opportunity rankings and handover packs.</text>
+  <rect x="754" y="94" width="348" height="236" fill="#111111" stroke="#D8D0C5"/>
+  <circle cx="928" cy="212" r="68" fill="#0D0D0D" stroke="#D8D0C5"/>
+  <circle cx="798" cy="212" r="34" fill="#0D0D0D" stroke="#D8D0C5"/>
+  <circle cx="1058" cy="212" r="34" fill="#0D0D0D" stroke="#D8D0C5"/>
+  <circle cx="928" cy="122" r="30" fill="#FF2A2F"/>
+  <circle cx="928" cy="302" r="30" fill="#FF2A2F"/>
+  <path d="M832 212H894M962 212H1024M928 152V178M928 246V272" stroke="#FF2A2F" stroke-width="2"/>
+  <text x="910" y="220" fill="#F1EEE7" font-family="Courier New, monospace" font-size="20" font-weight="900">YOU</text>
+  <text x="786" y="218" fill="#F1EEE7" font-family="Courier New, monospace" font-size="16" font-weight="900">IN</text>
+  <text x="1046" y="218" fill="#F1EEE7" font-family="Courier New, monospace" font-size="16" font-weight="900">PK</text>
+  <text x="916" y="128" fill="#fff" font-family="Courier New, monospace" font-size="16" font-weight="900">AI</text>
+  <text x="916" y="308" fill="#fff" font-family="Courier New, monospace" font-size="16" font-weight="900">FR</text>
 </svg>
-

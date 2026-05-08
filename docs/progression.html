@@ -9,129 +9,142 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <header class="topbar">
-      <nav class="nav shell" aria-label="Main navigation">
-        <a class="brand" href="index.html">
-          <span class="mark">WF</span>
-          <span>WorkflowForge</span>
-        </a>
-        <div class="links">
-          <a href="index.html">Demo</a>
-          <a class="active" href="progression.html">Progression</a>
-          <a href="why.html">Why this was built</a>
-          <a href="https://github.com/MohamadKanso/WorkflowForge">GitHub</a>
+    <div class="app-shell">
+      <aside class="side-rail" aria-label="Project navigation">
+        <div class="rail-logo">
+          <div class="dot-logo">WORK<br>FLOW<br><span>FORGE</span></div>
+          <div class="rail-version">open source · v0.1.0</div>
         </div>
-      </nav>
-    </header>
-
-    <main class="shell">
-      <section class="page-hero">
-        <h1>Progression</h1>
-        <p>
-          This page keeps the project history easy to read. It shows what was built, why it
-          mattered and what still belongs on the roadmap.
-        </p>
-      </section>
-
-      <section class="content-grid">
-        <div class="timeline">
-          <article class="phase">
-            <div class="phase-top">
-              <h2>Phase 1 · Project foundation</h2>
-              <span class="status">Complete</span>
+        <nav class="rail-nav" aria-label="Main navigation">
+          <a href="index.html"><span class="nav-icon">01</span><span><strong>Demo</strong><span>analyse context</span></span></a>
+          <a class="active" href="progression.html"><span class="nav-icon">02</span><span><strong>Progression</strong><span>build phases</span></span></a>
+          <a href="why.html"><span class="nav-icon">03</span><span><strong>Why built</strong><span>purpose map</span></span></a>
+          <a href="https://github.com/MohamadKanso/WorkflowForge"><span class="nav-icon">GH</span><span><strong>GitHub</strong><span>source code</span></span></a>
+        </nav>
+        <div class="rail-footer">
+          <div class="system-card">
+            <span class="micro">progress signal</span>
+            <div class="signal-bars" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
             </div>
-            <p>
-              Created the open-source structure: Python package, tests, examples, licence,
-              contribution notes and GitHub Actions. The goal was to make the repository feel
-              like a real tool that other developers can run and improve.
-            </p>
-          </article>
-
-          <article class="phase">
-            <div class="phase-top">
-              <h2>Phase 2 · Workflow Intelligence Engine</h2>
-              <span class="status">Complete</span>
-            </div>
-            <p>
-              Added a transparent engine that reads messy operational text and extracts workflow
-              steps, bottlenecks, likely owners and automation opportunities. The first version is
-              rule-based on purpose, so contributors can understand it without needing a paid model.
-            </p>
-          </article>
-
-          <article class="phase">
-            <div class="phase-top">
-              <h2>Phase 3 · Public browser demo</h2>
-              <span class="status">Complete</span>
-            </div>
-            <p>
-              Built a GitHub Pages demo where anyone can paste or upload a text process and see the
-              analysis instantly. This makes the project easier to judge quickly from a recruiter,
-              contributor or hiring manager point of view.
-            </p>
-          </article>
-
-          <article class="phase">
-            <div class="phase-top">
-              <h2>Phase 4 · Visualiser and handover pack</h2>
-              <span class="status">Complete</span>
-            </div>
-            <p>
-              Added Mermaid workflow diagrams, opportunity ranking, prototype architecture notes and
-              production handover guidance. This turns the output from "interesting analysis" into
-              something closer to a plan a team could act on.
-            </p>
-          </article>
-
-          <article class="phase">
-            <div class="phase-top">
-              <h2>Phase 5 · Operational memory layer</h2>
-              <span class="status">Next</span>
-            </div>
-            <p>
-              The next larger step is to persist recurring pain points over time. Instead of treating
-              every upload as a one-off document, WorkflowForge should build an evolving map of the
-              organisation's repeated workflow friction.
-            </p>
-          </article>
+            <p class="muted">Closed issues show what is done. Open issues show what comes next.</p>
+          </div>
         </div>
+      </aside>
 
-        <aside class="story">
-          <section class="story-section">
-            <span class="mono">What changed</span>
-            <h2>From idea to usable project</h2>
-            <p>
-              The first idea was broad: analyse messy business context and recommend useful AI
-              workflows. The implementation now has a working engine, a public demo, tests, open
-              issues and documentation.
-            </p>
-          </section>
+      <main class="main-board">
+        <header class="top-strip">
+          <div class="top-left">
+            <span class="wf-mark">WF</span>
+            <div>
+              <div class="top-title">WorkflowForge</div>
+              <div class="top-subtitle">project build record</div>
+            </div>
+          </div>
+          <nav class="top-links" aria-label="Page links">
+            <a href="index.html">Demo</a>
+            <a class="active" href="progression.html">Progression</a>
+            <a href="why.html">Why this was built</a>
+            <a href="https://github.com/MohamadKanso/WorkflowForge">GitHub</a>
+          </nav>
+        </header>
 
-          <section class="story-section">
-            <span class="mono">Current focus</span>
-            <h2>Make it useful before making it clever</h2>
-            <p>
-              The project deliberately starts with clear rules before adding more advanced model
-              support. That keeps the tool understandable, testable and friendly to new contributors.
-            </p>
-          </section>
+        <section class="page-title progression-title">
+          <div>
+            <span class="section-kicker">02 - Progression · public build record</span>
+            <h1>Show the work, not just the result.</h1>
+          </div>
+          <div class="progress-slab-grid">
+            <div class="slab">
+              <span class="section-kicker">closed</span>
+              <strong>4</strong>
+              <p class="muted">foundation and redesign issues completed</p>
+              <div class="progress-track"><span style="width: 70%"></span></div>
+            </div>
+            <div class="slab">
+              <span class="section-kicker">open</span>
+              <strong>3</strong>
+              <p class="muted">larger next steps left visible for contributors</p>
+              <div class="progress-track"><span style="width: 40%"></span></div>
+            </div>
+            <div class="slab">
+              <span class="section-kicker">preview</span>
+              <strong>Live</strong>
+              <p class="muted">GitHub Pages updates from the docs folder</p>
+              <div class="progress-track"><span style="width: 100%"></span></div>
+            </div>
+          </div>
+        </section>
 
-          <section class="story-section">
-            <span class="mono">Open work</span>
-            <h2>Good next issues</h2>
+        <section class="content-grid">
+          <div class="timeline">
+            <article class="phase">
+              <div class="phase-number">01</div>
+              <div class="phase-main">
+                <span class="section-kicker">foundation</span>
+                <h2>Project structure and engine</h2>
+                <p>Created the package, CLI, tests, examples, licence and contribution docs. This made WorkflowForge feel like a real open-source tool rather than a visual mock-up.</p>
+              </div>
+              <div class="phase-status">complete</div>
+            </article>
+
+            <article class="phase">
+              <div class="phase-number">02</div>
+              <div class="phase-main">
+                <span class="section-kicker">intelligence</span>
+                <h2>Workflow extraction and ranking</h2>
+                <p>Added a transparent rule-based engine that finds steps, bottlenecks, likely owner groups and automation opportunities from messy operational text.</p>
+              </div>
+              <div class="phase-status">complete</div>
+            </article>
+
+            <article class="phase">
+              <div class="phase-number">03</div>
+              <div class="phase-main">
+                <span class="section-kicker">public demo</span>
+                <h2>GitHub Pages preview</h2>
+                <p>Built the browser demo so people can try the project instantly. The README links directly to the live page, progression page and purpose page.</p>
+              </div>
+              <div class="phase-status">complete</div>
+            </article>
+
+            <article class="phase">
+              <div class="phase-number">04</div>
+              <div class="phase-main">
+                <span class="section-kicker">visual redesign</span>
+                <h2>Dark editorial operating system</h2>
+                <p>Reworked the UI around stronger visual storytelling: red/white/black contrast, hard panel borders, orbit visuals, progress slabs and simple diagrams.</p>
+              </div>
+              <div class="phase-status">complete</div>
+            </article>
+
+            <article class="phase next">
+              <div class="phase-number">05</div>
+              <div class="phase-main">
+                <span class="section-kicker">next</span>
+                <h2>Operational Memory Layer</h2>
+                <p>The next larger step is to persist repeated pain points over time, so WorkflowForge can build an evolving map of how work really moves inside a team.</p>
+              </div>
+              <div class="phase-status">open</div>
+            </article>
+          </div>
+
+          <aside class="story-section">
+            <span class="section-kicker">why show progression?</span>
+            <h2>It makes the project feel alive.</h2>
+            <p>A recruiter or contributor should be able to see the thinking behind the project quickly: what was built first, what changed, and what is still worth improving.</p>
             <ul>
-              <li>Add persistent operational memory with a small local database.</li>
-              <li>Add a React Flow visual mode beside Mermaid diagrams.</li>
-              <li>Add FastAPI endpoints for teams that want a backend service.</li>
-              <li>Add optional LLM providers for richer extraction.</li>
+              <li>Closed issues show finished work.</li>
+              <li>Open issues show honest next steps.</li>
+              <li>The UI explains the journey visually.</li>
             </ul>
-          </section>
-        </aside>
-      </section>
-    </main>
+          </aside>
+        </section>
 
-    <footer class="footer">
-      <div class="shell">The public GitHub issues mirror these phases so contributors can follow the build.</div>
-    </footer>
+        <footer class="footer">
+          The GitHub issues mirror this page: completed foundations, visible roadmap, and practical next work.
+        </footer>
+      </main>
+    </div>
   </body>
 </html>
