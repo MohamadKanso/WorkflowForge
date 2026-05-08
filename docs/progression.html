@@ -52,14 +52,14 @@
         <section class="page-title progression-title">
           <div>
             <span class="section-kicker">02 - Progression · public build record</span>
-            <h1>Show the work, not just the result.</h1>
+            <h1>How WorkflowForge is being built.</h1>
           </div>
           <div class="progress-slab-grid">
             <div class="slab">
               <span class="section-kicker">closed</span>
-              <strong>4</strong>
-              <p class="muted">foundation and redesign issues completed</p>
-              <div class="progress-track"><span style="width: 70%"></span></div>
+              <strong>5</strong>
+              <p class="muted">foundation, demo and UI clarity issues completed</p>
+              <div class="progress-track"><span style="width: 78%"></span></div>
             </div>
             <div class="slab">
               <span class="section-kicker">open</span>
@@ -83,7 +83,13 @@
               <div class="phase-main">
                 <span class="section-kicker">foundation</span>
                 <h2>Project structure and engine</h2>
-                <p>Created the package, CLI, tests, examples, licence and contribution docs. This made WorkflowForge feel like a real open-source tool rather than a visual mock-up.</p>
+                <p>The first version needed more than a landing page. It needed a real package, a CLI, tests, examples, contribution notes and a licence so someone could actually clone it and understand how it works.</p>
+                <div class="phase-notes">
+                  <span>Added Python package</span>
+                  <span>Added CLI analysis command</span>
+                  <span>Added example operations files</span>
+                  <span>Added tests and local setup notes</span>
+                </div>
               </div>
               <div class="phase-status">complete</div>
             </article>
@@ -93,7 +99,13 @@
               <div class="phase-main">
                 <span class="section-kicker">intelligence</span>
                 <h2>Workflow extraction and ranking</h2>
-                <p>Added a transparent rule-based engine that finds steps, bottlenecks, likely owner groups and automation opportunities from messy operational text.</p>
+                <p>The engine now reads messy process text and turns it into simple outputs: workflow steps, bottlenecks, owner groups and automation opportunities. The first version is rule-based on purpose, so contributors can inspect and improve it without needing a paid model.</p>
+                <div class="phase-notes">
+                  <span>Finds manual work</span>
+                  <span>Detects repeated tasks</span>
+                  <span>Ranks by impact and risk</span>
+                  <span>Creates a Mermaid workflow map</span>
+                </div>
               </div>
               <div class="phase-status">complete</div>
             </article>
@@ -103,7 +115,13 @@
               <div class="phase-main">
                 <span class="section-kicker">public demo</span>
                 <h2>GitHub Pages preview</h2>
-                <p>Built the browser demo so people can try the project instantly. The README links directly to the live page, progression page and purpose page.</p>
+                <p>The project needed to be visible quickly. The public demo lets someone paste or upload plain text and see the workflow analysis in the browser, with no account, no API key and no setup barrier.</p>
+                <div class="phase-notes">
+                  <span>Added live demo link</span>
+                  <span>Added README screenshots</span>
+                  <span>Added Progression page</span>
+                  <span>Added Why page</span>
+                </div>
               </div>
               <div class="phase-status">complete</div>
             </article>
@@ -112,18 +130,46 @@
               <div class="phase-number">04</div>
               <div class="phase-main">
                 <span class="section-kicker">visual redesign</span>
-                <h2>Dark editorial operating system</h2>
-                <p>Reworked the UI around stronger visual storytelling: red/white/black contrast, hard panel borders, orbit visuals, progress slabs and simple diagrams.</p>
+                <h2>Visual redesign and clarity pass</h2>
+                <p>The first interface was functional, but it felt too generic. The redesign moved towards a calmer dark editorial interface: clearer typography, useful visuals, softer red accents and pages that explain the project without overwhelming the reader.</p>
+                <div class="phase-notes">
+                  <span>Reduced oversized titles</span>
+                  <span>Added calmer visual rhythm</span>
+                  <span>Improved purpose explanations</span>
+                  <span>Regenerated screenshots</span>
+                </div>
+              </div>
+              <div class="phase-status">complete</div>
+            </article>
+
+            <article class="phase">
+              <div class="phase-number">05</div>
+              <div class="phase-main">
+                <span class="section-kicker">readability</span>
+                <h2>Calm interface and explanation pass</h2>
+                <p>The first redesign had stronger personality, but the headings were too large and the pages felt too intense. This phase reduced the visual weight, improved spacing, softened the typography and added more meaningful explanation to the Progression and Why pages.</p>
+                <div class="phase-notes">
+                  <span>Reduced title scale</span>
+                  <span>Made typography calmer</span>
+                  <span>Expanded progression writing</span>
+                  <span>Added purpose diagrams and decision matrix</span>
+                </div>
               </div>
               <div class="phase-status">complete</div>
             </article>
 
             <article class="phase next">
-              <div class="phase-number">05</div>
+              <div class="phase-number">06</div>
               <div class="phase-main">
                 <span class="section-kicker">next</span>
                 <h2>Operational Memory Layer</h2>
-                <p>The next larger step is to persist repeated pain points over time, so WorkflowForge can build an evolving map of how work really moves inside a team.</p>
+                <p>The next major step is persistence. Instead of treating every upload as a one-off analysis, WorkflowForge should remember repeated pain points, recurring workflows and repeated decisions over time.</p>
+                <div class="phase-notes">
+                  <span>Store structured findings</span>
+                  <span>Track repeated bottlenecks</span>
+                  <span>Show trend history</span>
+                  <span>Avoid storing raw sensitive text by default</span>
+                </div>
               </div>
               <div class="phase-status">open</div>
             </article>
@@ -131,12 +177,13 @@
 
           <aside class="story-section">
             <span class="section-kicker">why show progression?</span>
-            <h2>It makes the project feel alive.</h2>
-            <p>A recruiter or contributor should be able to see the thinking behind the project quickly: what was built first, what changed, and what is still worth improving.</p>
+            <h2>It makes the project easier to trust.</h2>
+            <p>A recruiter or contributor should be able to see the thinking behind the project quickly: what was built first, what changed, what was improved after feedback and what is still worth building next.</p>
             <ul>
-              <li>Closed issues show finished work.</li>
-              <li>Open issues show honest next steps.</li>
-              <li>The UI explains the journey visually.</li>
+              <li>Closed issues show finished work, not just claims.</li>
+              <li>Open issues show an honest roadmap.</li>
+              <li>The page explains why each phase mattered.</li>
+              <li>The visual rhythm helps people scan the story without reading every word.</li>
             </ul>
           </aside>
         </section>

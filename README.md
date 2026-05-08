@@ -56,6 +56,10 @@ automation opportunities and generate implementation-ready workflow architecture
 
 ![WorkflowForge progression page](docs/assets/screenshot-progression.png)
 
+### 4. Understand why it was built
+
+![WorkflowForge why page](docs/assets/screenshot-why.png)
+
 ## What It Does
 
 WorkflowForge takes messy operational context and turns it into a clearer system.
@@ -213,4 +217,3 @@ help teams decide what deserves deeper engineering work.
 ## Licence
 
 MIT.
-
