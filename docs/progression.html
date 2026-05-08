@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The build progression for WorkflowForge.">
+    <title>WorkflowForge · Progression</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="index.html">
+          <span class="mark">WF</span>
+          <span>WorkflowForge</span>
+        </a>
+        <div class="links">
+          <a href="index.html">Demo</a>
+          <a class="active" href="progression.html">Progression</a>
+          <a href="why.html">Why this was built</a>
+          <a href="https://github.com/MohamadKanso/WorkflowForge">GitHub</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="shell">
+      <section class="page-hero">
+        <h1>Progression</h1>
+        <p>
+          This page keeps the project history easy to read. It shows what was built, why it
+          mattered and what still belongs on the roadmap.
+        </p>
+      </section>
+
+      <section class="content-grid">
+        <div class="timeline">
+          <article class="phase">
+            <div class="phase-top">
+              <h2>Phase 1 · Project foundation</h2>
+              <span class="status">Complete</span>
+            </div>
+            <p>
+              Created the open-source structure: Python package, tests, examples, licence,
+              contribution notes and GitHub Actions. The goal was to make the repository feel
+              like a real tool that other developers can run and improve.
+            </p>
+          </article>
+
+          <article class="phase">
+            <div class="phase-top">
+              <h2>Phase 2 · Workflow Intelligence Engine</h2>
+              <span class="status">Complete</span>
+            </div>
+            <p>
+              Added a transparent engine that reads messy operational text and extracts workflow
+              steps, bottlenecks, likely owners and automation opportunities. The first version is
+              rule-based on purpose, so contributors can understand it without needing a paid model.
+            </p>
+          </article>
+
+          <article class="phase">
+            <div class="phase-top">
+              <h2>Phase 3 · Public browser demo</h2>
+              <span class="status">Complete</span>
+            </div>
+            <p>
+              Built a GitHub Pages demo where anyone can paste or upload a text process and see the
+              analysis instantly. This makes the project easier to judge quickly from a recruiter,
+              contributor or hiring manager point of view.
+            </p>
+          </article>
+
+          <article class="phase">
+            <div class="phase-top">
+              <h2>Phase 4 · Visualiser and handover pack</h2>
+              <span class="status">Complete</span>
+            </div>
+            <p>
+              Added Mermaid workflow diagrams, opportunity ranking, prototype architecture notes and
+              production handover guidance. This turns the output from "interesting analysis" into
+              something closer to a plan a team could act on.
+            </p>
+          </article>
+
+          <article class="phase">
+            <div class="phase-top">
+              <h2>Phase 5 · Operational memory layer</h2>
+              <span class="status">Next</span>
+            </div>
+            <p>
+              The next larger step is to persist recurring pain points over time. Instead of treating
+              every upload as a one-off document, WorkflowForge should build an evolving map of the
+              organisation's repeated workflow friction.
+            </p>
+          </article>
+        </div>
+
+        <aside class="story">
+          <section class="story-section">
+            <span class="mono">What changed</span>
+            <h2>From idea to usable project</h2>
+            <p>
+              The first idea was broad: analyse messy business context and recommend useful AI
+              workflows. The implementation now has a working engine, a public demo, tests, open
+              issues and documentation.
+            </p>
+          </section>
+
+          <section class="story-section">
+            <span class="mono">Current focus</span>
+            <h2>Make it useful before making it clever</h2>
+            <p>
+              The project deliberately starts with clear rules before adding more advanced model
+              support. That keeps the tool understandable, testable and friendly to new contributors.
+            </p>
+          </section>
+
+          <section class="story-section">
+            <span class="mono">Open work</span>
+            <h2>Good next issues</h2>
+            <ul>
+              <li>Add persistent operational memory with a small local database.</li>
+              <li>Add a React Flow visual mode beside Mermaid diagrams.</li>
+              <li>Add FastAPI endpoints for teams that want a backend service.</li>
+              <li>Add optional LLM providers for richer extraction.</li>
+            </ul>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell">The public GitHub issues mirror these phases so contributors can follow the build.</div>
+    </footer>
+  </body>
+</html>
