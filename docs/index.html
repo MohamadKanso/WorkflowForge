@@ -8,22 +8,21 @@
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
-    <style data-redesign="editorial-square">
-      :root { --bg: #111414; --ink: #0d1010; --panel: #191d1c; --panel-2: #202522; --paper: #eeece4; --paper-dim: #b9b8ad; --muted: #858b83; --line: #555b55; --line-dark: #2c322e; --red: #b35c4c; --red-soft: rgba(179,92,76,.16); --shadow: none; }
-      *, *::before, *::after { border-radius: 0 !important; box-shadow: none !important; background-image: none !important; }
-      body { background: var(--bg); color: var(--paper); }
-      body::before { display: none; }
-      .side-rail { background: #0d1010; border-right: 1px solid var(--line); }
-      .dot-logo span, .primary, .red, .status-grid strong { color: var(--red); }
-      .main-board { background: var(--bg); }
-      .top-strip, .panel, .visual-card, .prototype-panel, .system-card, .profile-card { background: var(--panel); border-color: var(--line-dark); }
-      button, input, textarea, select { border-radius: 0 !important; }
-      .button.primary, button.primary { background: var(--red); color: var(--ink); border-color: var(--red); }
-      .button.ghost, button.ghost { background: transparent; color: var(--paper); border-color: var(--line); }
-      .signal-bars span, .mini-bars span, .mini-flow span { background: var(--red); }
-      .orbit-node { background: var(--panel-2); border-color: var(--line); }
-      .orbit-node.red { border-color: var(--red); color: var(--paper); }
-    </style>
+<style data-redesign="editorial-square">
+  :root { --bg: #070707 !important; --ink: #0d0d0d !important; --panel: #111111 !important; --panel-2: #171717 !important; --paper: #f1eee7 !important; --paper-dim: #c9c1b6 !important; --muted: #8b8580 !important; --line: #d8d0c5 !important; --line-dark: #34302d !important; --red: #ff2a2f !important; --red-soft: rgba(255, 42, 47, 0.16) !important; --shadow: none !important; }
+  *, *::before, *::after { border-radius: 0 !important; box-shadow: none !important; }
+  body { background: var(--bg) !important; color: var(--paper) !important; background-image: none !important; }
+  body::before { display: none; }
+  .side-rail { background: var(--ink); border-right: 1px solid var(--line-dark); }
+  .dot-logo span, .primary, .red, .status-grid strong { color: var(--red); }
+  .main-board { background: var(--bg); }
+  .top-strip, .panel, .visual-card, .prototype-panel, .system-card, .profile-card { border-color: var(--line-dark); }
+  .button.primary, button.primary { background: var(--red); color: var(--ink); border-color: var(--red); }
+  .button.ghost, button.ghost { background: transparent; color: var(--paper); border-color: var(--line-dark); }
+  .signal-bars span, .mini-bars span, .mini-flow span { background: var(--red); }
+  .orbit-node { background: var(--panel-2); border-color: var(--line-dark); }
+  .orbit-node.red { border-color: var(--red); color: var(--paper); }
+</style>
   </head>
   <body>
     <div class="app-shell">
